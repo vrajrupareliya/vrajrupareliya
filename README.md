@@ -1,4 +1,5 @@
-<img width="1200" height="630" alt="opengraph-image" src="https://github.com/user-attachments/assets/71eb1705-a097-4c9d-8881-a056ea94d447" />
+<img width="1200" height="630" alt="og-image" src="https://github.com/user-attachments/assets/5c41b842-3a2f-4839-831e-8877e90e5441" />
+
 
 I care deeply about visual craft and obsess over the small details that make an interface feel right and human.
 
